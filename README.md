@@ -46,7 +46,7 @@
 
 ### 📊 GitHub Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yan-Y1&amp;theme=xcode&amp;bg_color=00000000&amp;hide_border=true&amp;color=489ad7&amp;hide_title=true" width="100%" alt="Yan-Y1 contribution graph">
+<img src="https://ghchart.rshah.org/219d91/Yan-Y1" width="100%" alt="Yan-Y1 contribution graph">
 
 [全部仓库](https://github.com/Yan-Y1?tab=repositories) · [插画与排版灵感来自 sun0225SUN](https://github.com/sun0225SUN)
 
