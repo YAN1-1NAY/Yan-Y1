@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#29435c"/></pattern><linearGradient id="bg"><stop stop-color="#070e1c"/><stop offset="1" stop-color="#102840"/></linearGradient>
+<g id="pins" stroke="#46869d" fill="none" stroke-width="2"><path d="M-39 -54v-25l-36 -36v-70"/><path d="M-26 -54v-25l-24 -36v-70"/><path d="M-13 -54v-25l-12 -36v-70"/><path d="M0 -54v-25l0 -36v-70"/><path d="M13 -54v-25l12 -36v-70"/><path d="M26 -54v-25l24 -36v-70"/><path d="M39 -54v-25l36 -36v-70"/></g></defs>
+<rect width="1000" height="248" rx="16" fill="url(#bg)"/><rect width="1000" height="248" fill="url(#g)"/>
+<g font-family="monospace" fill="#62f3d7"><text x="48" y="52" font-size="17" letter-spacing="4">EMBEDDED SYSTEMS</text>
+<text x="43" y="139" font-size="86" font-weight="bold" fill="#eff7ff">YAN_NAY</text>
+<text x="49" y="201" font-size="20" fill="#b4cee8">STM32  /  ESP32-S3  /  FreeRTOS  /  LVGL</text>
+<g transform="translate(790 124)"><use href="#pins" transform="rotate(0)"/><use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+<rect x="-55" y="-55" width="110" height="110" rx="9" stroke="#62f3d7" stroke-width="3" fill="#091726"/><circle cx="-41" cy="-41" r="4"/><path d="M-42 6h17v-24h25v36h23v-24h19" fill="none" stroke="#62f3d7" stroke-width="5" stroke-linejoin="round"><animate attributeName="opacity" values="1;.45;1" dur="3s" repeatCount="indefinite"/></path></g></g></svg>
